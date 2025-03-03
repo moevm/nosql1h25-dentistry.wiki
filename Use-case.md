@@ -1,5 +1,7 @@
 # Макет
 ![ui_mockup](https://github.com/user-attachments/assets/ce2ce566-925d-45aa-a9c3-8c96200105fd)
+![](https://github.com/moevm/nosql1h25-dentistry/blob/main/ui_mockup.png)
+
 # Сценарии использования
 ## Все роли пользователей
 ### 0. Авторизация при первом посещении
